@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /yonetim.html
+Sitemap: https://www.celikerler.com/sitemap.xml
